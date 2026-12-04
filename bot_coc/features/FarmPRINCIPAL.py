@@ -22,7 +22,7 @@ class FarmPRINCIPAL:
         self.tryFoundAttackPRINCIPAL = 0
 
         self.red_verif_attack_color = (208,13,14)
-        self.grey_star_color = (174,175,170)
+        self.grey_star_color = (184,197,214)
         self.orange_verif_home_color = (229,151,57)
         self.positions_ready = False
         self.pause_callback = None
@@ -125,7 +125,7 @@ class FarmPRINCIPAL:
         self.bot.Click(self.buttons["surrender"])
         time.sleep(0.2)
         self.bot.Click(self.buttons["surrender_okay"])
-        time.sleep(0.2)
+        time.sleep(1.0)
         self.bot.Click(self.buttons["return_home"])
 
         # attente d'etre a la base
